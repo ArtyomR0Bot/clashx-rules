@@ -18,3 +18,4 @@ payload:
   - '+.sankakucomplex.com'
   - '+.konachan.net'
   - '+.konachan.com'
+  - '+.nyaa.si'
